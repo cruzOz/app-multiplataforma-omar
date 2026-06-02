@@ -1,63 +1,65 @@
-This is a Kotlin Multiplatform project targeting Android, iOS, Web.
+# Aplicación Multiplataforma de Gestión de Clientes y Productos
 
-* [/composeApp](./composeApp/src) is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-  - [commonMain](./composeApp/src/commonMain/kotlin) is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    the [iosMain](./composeApp/src/iosMain/kotlin) folder would be the right place for such calls.
-    Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./composeApp/src/jvmMain/kotlin)
-    folder is the appropriate location.
+## Descripción
 
-* [/iosApp](./iosApp/iosApp) contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform,
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+Aplicación desarrollada utilizando Kotlin Multiplatform para la administración de clientes y productos mediante operaciones CRUD (Crear, Consultar, Actualizar y Eliminar).
 
-### Build and Run Android Application
+El sistema permite gestionar información de clientes y productos desde una interfaz moderna desarrollada con Compose Multiplatform, consumiendo una API REST desarrollada en PHP y validada mediante Postman.
 
-To build and run the development version of the Android app, use the run configuration from the run widget
-in your IDE’s toolbar or build it directly from the terminal:
-- on macOS/Linux
-  ```shell
-  ./gradlew :composeApp:assembleDebug
-  ```
-- on Windows
-  ```shell
-  .\gradlew.bat :composeApp:assembleDebug
-  ```
+## Tecnologías utilizadas
 
-### Build and Run Web Application
+* Kotlin Multiplatform
+* Compose Multiplatform
+* Android
+* Web (JavaScript)
+* PHP
+* JSON
+* Postman
+* GitHub
 
-To build and run the development version of the web app, use the run configuration from the run widget
-in your IDE's toolbar or run it directly from the terminal:
-- for the Wasm target (faster, modern browsers):
-  - on macOS/Linux
-    ```shell
-    ./gradlew :composeApp:wasmJsBrowserDevelopmentRun
-    ```
-  - on Windows
-    ```shell
-    .\gradlew.bat :composeApp:wasmJsBrowserDevelopmentRun
-    ```
-- for the JS target (slower, supports older browsers):
-  - on macOS/Linux
-    ```shell
-    ./gradlew :composeApp:jsBrowserDevelopmentRun
-    ```
-  - on Windows
-    ```shell
-    .\gradlew.bat :composeApp:jsBrowserDevelopmentRun
-    ```
+## Funcionalidades
 
-### Build and Run iOS Application
+### Gestión de Clientes
 
-To build and run the development version of the iOS app, use the run configuration from the run widget
-in your IDE’s toolbar or open the [/iosApp](./iosApp) directory in Xcode and run it from there.
+* Registrar clientes
+* Consultar clientes
+* Editar clientes
+* Eliminar clientes
 
----
+### Gestión de Productos
 
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html),
-[Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform/#compose-multiplatform),
-[Kotlin/Wasm](https://kotl.in/wasm/)…
+* Registrar productos
+* Consultar productos
+* Editar productos
+* Eliminar productos
 
-We would appreciate your feedback on Compose/Web and Kotlin/Wasm in the public Slack channel [#compose-web](https://slack-chats.kotlinlang.org/c/compose-web).
-If you face any issues, please report them on [YouTrack](https://youtrack.jetbrains.com/newIssue?project=CMP).
+## Arquitectura
+
+El proyecto está compuesto por:
+
+* Frontend Android
+* Frontend Web
+* Backend PHP
+* Persistencia mediante archivos JSON
+* Consumo de API REST utilizando Ktor Client
+
+## Plataformas soportadas
+
+* Android
+* Web
+* iOS (configuración incluida en Kotlin Multiplatform)
+
+## Evidencias de funcionamiento
+
+* Consumo de API mediante Postman.
+* Gestión completa de clientes y productos.
+* Ejecución en Android.
+* Ejecución en navegador Web.
+
+## Autor
+
+Omar Cruz Zaragoza
+
+Ingeniería en Computación
+
+Instituto Tecnológico del Valle de Oaxaca
